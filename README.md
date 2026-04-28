@@ -2,7 +2,7 @@
 
 ## Overview
 
-This dataset contains 95k Russian wold quotes. The original raw 340 MB file was found in the [neurovolk repository](https://github.com/cotheq/neurovolk). The goal of this project is to split that stream into individual quotes, remove exact duplicates, filter near-duplicates at the character level, and save the result as a clean CSV ready for reuse.
+This dataset contains 95k Russian wolf quotes. The original raw 340 MB file was found in the [neurovolk repository](https://github.com/cotheq/neurovolk). The goal of this project is to split that stream into individual quotes, remove exact duplicates, filter near-duplicates at the character level, and save the result as a clean CSV ready for reuse.
 
 After splitting, the dataset contains `2,323,394` raw quote fragments. Exact deduplication leaves `100,545` unique quotes. MinHash and LSH filtering removes another `5,599` near-duplicates, and the final dataset contains `94,946` quotes. Here is the quote length distribution after the whole processing:
 
